@@ -8,7 +8,7 @@ All notable changes to MitiBar are recorded here. The format follows
 
 ### Changed
 
-- MitiBar now uses jiff 1.0 for the clock and time zones. Nothing changes on screen (ADR-0014).
+- MitiBar now uses jiff 1.0 for the clock and time zones. Nothing changes on screen.
 
 ### Security
 
