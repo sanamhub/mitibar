@@ -9,6 +9,8 @@ All notable changes to MitiBar are recorded here. The format follows
 ### Changed
 
 - MitiBar now uses jiff 1.0 for the clock and time zones. Nothing changes on screen.
+- nepdate and nepdate-patro 1.0.0, the first stable release of the date and calendar
+  libraries.
 
 ### Security
 
