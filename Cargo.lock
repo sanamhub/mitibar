@@ -2903,15 +2903,15 @@ dependencies = [
 
 [[package]]
 name = "nepdate"
-version = "0.1.0-beta.1"
+version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c924e5d80267d829083ff29bfe08308bdd671677e89ecd22bc76634b5154b34e"
+checksum = "c61d589ba24197e62037ebd00e05d956d70077235a575c2347511be0a48677fa"
 
 [[package]]
 name = "nepdate-patro"
-version = "0.1.0-beta.1"
+version = "1.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "26d38355806d83347606c42033023f572d35f9bffb9928431b74990f0e0c597e"
+checksum = "2611b884948e32f2a2debc648350fffc8d3bdb6e6401f4dcd28d984652c321ad"
 dependencies = [
  "nepdate",
 ]
