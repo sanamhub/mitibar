@@ -23,9 +23,9 @@ Cold start is the `tray ready in ...` line, from the start of `main` to the firs
 Each run is a fresh process with the same settings. The load is sampled before the run, during the
 startup interval and after it. A run is LOADED when any of those samples is 15 % or more.
 
-ADR-0007 judges idle memory on private bytes and records the working set without a verdict. The
+The performance targets judge idle memory on private bytes and record the working set without a verdict. The
 CPU edge is 0.5 % of one core. Binary size is load-independent. Memory is in MiB, written MB as
-in ADR-0007; the exact byte counts are in brackets.
+in the targets; the exact byte counts are in brackets.
 
 ## Results
 
@@ -125,8 +125,8 @@ The private bytes stay at about 33 MiB with the 40 MiB target, and the idle CPU 
 0.017 % against the 0.5 % edge, in every quiet row. The private bytes are about 0.6 MiB lower
 with the font subsets. The working set swings from run to run (59.7 and 51.1 MiB for the same
 build before the change, 49.7 MiB in both quiet rounds after), so no figure is claimed for it.
-The working set is recorded, not judged (ADR-0007). Each quiet row is 90 s, not the 5 minutes ADR-0007
-asks for. The 1.0.0 release went out before that row was taken.
+The working set is recorded, not judged. Each quiet row is 90 s, not the 5 minutes the targets
+ask for. The 1.0.0 release went out before that row was taken.
 
 Cold start was not measured again.
 

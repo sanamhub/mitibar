@@ -123,9 +123,7 @@ Privacy: MitiBar connects to the internet only when you press Check for updates,
 on automatic checks, when Settings opens, at most once a day. The check asks GitHub for the latest
 version number and sends nothing else. When a newer version exists, Download and install fetches
 that release's installer and signature, checks the signature against the key built into the app,
-and sends nothing else ([ADR-0011](docs/adr/0011-check-for-updates-on-request.md),
-[ADR-0012](docs/adr/0012-one-click-update.md),
-[ADR-0013](docs/adr/0013-optional-automatic-update-check.md)). MitiBar stores only its settings
+and sends nothing else. MitiBar stores only its settings
 file and a log file on your own machine.
 
 ## License
