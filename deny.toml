@@ -19,6 +19,9 @@ ignore = [
     # pin-utils is archived upstream; Slint's spin_on uses it to pin one future while compiling
     # and rendering. It holds no unsafe input path and has no safe upgrade until Slint drops it.
     "RUSTSEC-2026-0441", # pin-utils unmaintained, via slint (spin_on)
+    # chrono is archived upstream. Only Slint (i-slint-core) depends on it; the widget does not
+    # use it, and there is no safe upgrade until Slint drops it.
+    "RUSTSEC-2026-0543", # chrono unmaintained, via slint (i-slint-core)
 ]
 
 [licenses]
