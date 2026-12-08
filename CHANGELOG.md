@@ -10,6 +10,11 @@ All notable changes to MitiBar are recorded here. The format follows
 
 - MitiBar now uses jiff 1.0 for the clock and time zones. Nothing changes on screen.
 
+### Security
+
+- serde_json 1.0.157 and url 2.5.9, which fix published advisories in JSON parsing and URL
+  handling.
+
 ## [1.1.0] - 2026-11-10
 
 ### Added
