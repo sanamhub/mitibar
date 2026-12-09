@@ -6,6 +6,16 @@ All notable changes to MitiBar are recorded here. The format follows
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-09
+
+### Fixed
+
+- The Linux AppImage builds again. The packaging tool now refuses an AppRun that other users
+  cannot run, so the release build sets its mode to 0755 first.
+
+1.1.2 ships the 1.1.1 changes below; 1.1.1 was tagged but not released because the Linux
+package did not build.
+
 ## [1.1.1] - 2026-12-09
 
 ### Changed
