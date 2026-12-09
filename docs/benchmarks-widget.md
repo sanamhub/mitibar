@@ -151,3 +151,24 @@ is met.
 The binary size was not measured again; the 1.0.0 figure is in the table above.
 
 
+
+## 1.1.1 idle row (2026-12-09)
+
+Same machine, same temporary settings and the same method, on the `release-widget` build of
+1.1.1 (`cargo xtask widget-idle --minutes 5`). The machine was quiet before the run (2.7 %), but
+the mean load during it was 15.7 %, just over the 15 % line, so the row is LOADED and gets no
+verdict.
+
+| Metric | Target | Measured | Verdict |
+|---|---|---|---|
+| Idle private bytes, popup closed, 5 min | ≤ 40 MB | 32.52 MB (34,103,296 bytes) | LOADED, no verdict |
+| Idle working set, popup closed, 5 min | recorded only | 60.64 MB (63,582,208 bytes) | not judged |
+| Idle CPU, popup closed, 5 min | about 0 %, edge 0.5 % of one core | 0.082 % (0.250 CPU s in 303.2 s) | LOADED, no verdict |
+| Threads | recorded only | 4 | not judged |
+
+The all-CPU load during the run ranged from 1.3 % to 77.0 %. The private figure is below 40 MB
+and the CPU figure is below the 0.5 % edge, in line with the 1.1.0 row. 1.1.1 changes only the
+`nepdate` and `nepdate-patro` libraries, so no change in idle cost was expected. A quiet row is
+still needed before the runbook's quiet-row gate is met.
+
+The binary size was not measured again; the 1.0.0 figure is in the table above.
