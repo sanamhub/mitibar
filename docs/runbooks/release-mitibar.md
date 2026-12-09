@@ -133,9 +133,8 @@ Do this on each OS on a clean user account, with the network disconnected or a f
    first instance's popup. On Windows, confirm no second process remains.
 6. One-click update from the installed previous build. Install the previous published build,
    press Check for updates, then Download and install, and confirm the app checks the minisign
-   signature and replaces the running copy with this build. This applies once a later release
-   exists; for 1.1.0 it is N/A, because 1.0.0 has no one-click and 1.1.0 is the first build that
-   can install one.
+   signature and replaces the running copy with this build. Start from 1.1.0 or later: 1.0.0
+   has no one-click update, and 1.1.0 is the first build that can install one.
 7. No network while automatic checks are off and Settings is closed: on Windows, Resource Monitor
    or `Get-NetTCPConnection -OwningProcess <pid>` shows no connections; on macOS/Linux,
    `lsof -i -p <pid>` is empty. The app has no telemetry. The only connections are Check for

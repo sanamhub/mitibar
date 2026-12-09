@@ -6,6 +6,8 @@ All notable changes to MitiBar are recorded here. The format follows
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-09
+
 ### Changed
 
 - MitiBar now uses jiff 1.0 for the clock and time zones. Nothing changes on screen.
