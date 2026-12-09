@@ -186,7 +186,8 @@ then publishes the draft. The release notes name any unsigned build warnings.
 - [ ] Record the release in the maintainer notes.
 - [ ] In `nepdate`, set `MITIBAR_VERSION` in `site/src/data/ports.ts` to the released version. Do
       this only after the GitHub release is published, so every download link resolves.
-- [ ] Run `npm ci`, `npm run check` and `npm run build` in `site/`.
+- [ ] Run `bun install --frozen-lockfile`, `bun run check` and `bun run build` in `site/`. The
+      site uses bun and has no `package-lock.json`, so `npm ci` fails.
 - [ ] Open the site pull request. Check its Cloudflare preview at `/mitibar/` and
       `/docs/apps/mitibar/`, then merge it.
 - [ ] Confirm the production deployment. If Workers Builds did not run for the merge, run
