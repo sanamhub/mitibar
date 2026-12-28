@@ -20,5 +20,8 @@ updates:
     cooldown:
       default-days: 14
     groups:
+      # init and analyze must move together, or CodeQL fails on the version mismatch.
+      codeql:
+        patterns: ["github/codeql-action*"]
       minor-and-patch:
         update-types: [minor, patch]
